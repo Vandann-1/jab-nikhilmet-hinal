@@ -1,0 +1,99 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    color-scheme: light only;
+    supported-color-schemes: light;
+    --background: #FAF1E2;
+    --foreground: #2C2523;
+  }
+}
+
+html {
+  color-scheme: light only;
+  supported-color-schemes: light;
+}
+
+html, body {
+  color: var(--foreground);
+  background-color: #FAF1E2 !important;
+  font-family: 'Cormorant Garamond', Georgia, serif;
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+  margin: 0;
+  padding: 0;
+}
+
+/* Warm Ivory/Cream Wedding Background (Matches Video) */
+.wedding-bg {
+  background-color: #FAF1E2;
+}
+
+/* White Handmade Paper Texture (Exclusively for Envelope Screen) */
+.envelope-paper-bg {
+  background-color: #FFFFFF;
+  background-image: url('/images/white-paper-texture.png');
+  background-repeat: repeat;
+}
+
+/* Custom Gold Shimmer Text */
+.gold-shimmer-text {
+  background: linear-gradient(110deg, #8B6514 0%, #D4AF37 35%, #FFF8DC 50%, #D4AF37 65%, #8B6514 100%);
+  background-size: 200% auto;
+  color: transparent;
+  -webkit-background-clip: text;
+  background-clip: text;
+  animation: shine 4s linear infinite;
+}
+
+@keyframes shine {
+  to {
+    background-position: 200% center;
+  }
+}
+
+/* Floating Flower Petals Animation */
+@keyframes petalFall {
+  0% {
+    transform: translateY(-10vh) rotate(0deg) translateX(0);
+    opacity: 0;
+  }
+  15% {
+    opacity: 0.85;
+  }
+  85% {
+    opacity: 0.85;
+  }
+  100% {
+    transform: translateY(105vh) rotate(360deg) translateX(35px);
+    opacity: 0;
+  }
+}
+
+.falling-petal {
+  position: fixed;
+  top: -20px;
+  pointer-events: none;
+  z-index: 15;
+  animation: petalFall linear infinite;
+}
+
+/* Smooth minimal scrollbar */
+::-webkit-scrollbar {
+  width: 5px;
+}
+
+::-webkit-scrollbar-track {
+  background: #FAF1E2;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #E2D0B6;
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #C4A252;
+}
