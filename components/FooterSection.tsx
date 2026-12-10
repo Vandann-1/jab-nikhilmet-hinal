@@ -18,7 +18,7 @@ export default function FooterSection({ onReopenEnvelope }: FooterSectionProps) 
         {/* Royal Wedding Crest */}
         <div className="w-24 h-24 sm:w-28 sm:h-28 mx-auto flex items-center justify-center mb-3">
           <img
-            src="/images/nh-royal-crest.png"
+            src="/images/hn-royal-crest.png"
             alt="Nikhil & Hinal Royal Crest"
             className="w-full h-full object-contain filter drop-shadow-md"
           />

@@ -54,7 +54,7 @@ export default function Envelope({ onOpen, onStartOpen, isOpen }: EnvelopeProps)
       });
     } catch {}
 
-    // Transition to the main page after the royal NH logo zoom
+    // Transition to the main page after the royal HN logo zoom
     openTimerRef.current = setTimeout(() => {
       onOpen();
     }, 2400);
@@ -87,7 +87,7 @@ export default function Envelope({ onOpen, onStartOpen, isOpen }: EnvelopeProps)
             >
               {/* High-res authentic lace-embossed burgundy envelope */}
               <img
-                src="/images/royal-envelope-nh.jpg"
+                src="/images/royal-envelope.png"
                 alt="Royal Wedding Envelope"
                 className="w-full h-full object-cover block"
                 draggable={false}
@@ -129,7 +129,7 @@ export default function Envelope({ onOpen, onStartOpen, isOpen }: EnvelopeProps)
               </motion.div>
             </motion.div>
 
-            {/* 2. Pure White Background Screen with Zooming NH Logo Only */}
+            {/* 2. Pure White Background Screen with Zooming HN Logo Only */}
             <AnimatePresence>
               {opening && (
                 <motion.div
@@ -142,7 +142,7 @@ export default function Envelope({ onOpen, onStartOpen, isOpen }: EnvelopeProps)
                   {/* Subtle warm golden ambient glow */}
                   <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[520px] h-[520px] rounded-full bg-gold-100/60 blur-3xl pointer-events-none" />
 
-                  {/* Majestic NH Crest Logo Alone with Zoom Animation */}
+                  {/* Majestic HN Crest Logo Alone with Zoom Animation */}
                   <motion.div
                     initial={{ scale: 0.15, opacity: 0 }}
                     animate={{ scale: [0.15, 1.12, 1], opacity: 1 }}
@@ -150,7 +150,7 @@ export default function Envelope({ onOpen, onStartOpen, isOpen }: EnvelopeProps)
                     className="w-64 h-64 sm:w-72 sm:h-72 relative flex items-center justify-center"
                   >
                     <img
-                      src="/images/nh-royal-crest.png"
+                      src="/images/hn-royal-crest.png"
                       alt="Nikhil & Hinal Royal Crest"
                       className="w-full h-full object-contain filter drop-shadow-2xl"
                     />

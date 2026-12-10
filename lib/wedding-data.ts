@@ -115,7 +115,7 @@ export const weddingData: WeddingData = {
       motherName: "Smt. Induben Mukeshbhai Rathod",
       role: "The Groom",
     },
-    monogram: "N & H",
+    monogram: "H & N",
     hashtag: "#JabNikhilMetHinal",
     auspiciousSymbol: "|| श्री गणेशाय नमः ||",
     tagline: "cordially invite you to the wedding of our son",

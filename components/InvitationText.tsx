@@ -80,7 +80,7 @@ export default function InvitationText() {
             className="w-40 h-40 sm:w-48 sm:h-48 mx-auto my-1"
           >
             <img
-              src="/images/nh-royal-crest.png"
+              src="/images/hn-royal-crest.png"
               alt="Nikhil & Hinal Royal Crest"
               className="w-full h-full object-contain filter drop-shadow-md"
             />

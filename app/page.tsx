@@ -37,7 +37,7 @@ export default function Home() {
       {/* 1. Falling Petals Ambient Background */}
       <FallingPetals />
 
-      {/* 2. Full-Screen Landing Envelope with Centered NH Monogram & #JabNikhilMetHinal Animation */}
+      {/* 2. Full-Screen Landing Envelope with Centered HN Monogram & #JabNikhilMetHinal Animation */}
       <Envelope 
         isOpen={isEnvelopeOpen} 
         onOpen={handleOpenEnvelope} 

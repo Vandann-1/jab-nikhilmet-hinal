@@ -13,10 +13,10 @@ export const metadata: Metadata = {
   description: `We cordially invite you to celebrate the wedding ceremony of ${weddingData.couple.groom.fullName} & ${weddingData.couple.bride.fullName} on ${weddingData.theDate.formattedDisplayDate}. ${weddingData.couple.hashtag}`,
   icons: {
     icon: [
-      { url: "/images/nh-royal-crest.png", type: "image/png" },
+      { url: "/images/hn-royal-crest.png", type: "image/png" },
     ],
     apple: [
-      { url: "/images/nh-royal-crest.png", type: "image/png" },
+      { url: "/images/hn-royal-crest.png", type: "image/png" },
     ],
   },
   openGraph: {

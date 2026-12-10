@@ -54,15 +54,15 @@ export default function HeaderNav() {
       {/* 100% Balanced and Centered Container */}
       <div className="relative w-full flex items-center justify-between px-3.5 min-h-[34px]">
         
-        {/* Left: Intertwined NH Royal Crest (Width: 32px) */}
+        {/* Left: Intertwined HN Royal Crest (Width: 32px) */}
         <div 
           className="w-8 h-8 rounded-full bg-white p-0.5 border border-[#D4AF37] shadow-sm flex items-center justify-center shrink-0 cursor-pointer z-10 overflow-hidden" 
           onClick={scrollToDate}
           title="Save the Date"
         >
           <img
-            src="/images/nh-royal-crest.png"
-            alt="NH Royal Crest"
+            src="/images/hn-royal-crest.png"
+            alt="HN Royal Crest"
             className="w-full h-full object-contain"
             style={{ imageRendering: "-webkit-optimize-contrast" }}
           />
