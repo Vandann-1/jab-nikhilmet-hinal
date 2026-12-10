@@ -54,7 +54,7 @@ export default function Home() {
       <div className="w-full max-w-[450px] min-h-screen bg-[#FAF1E2] relative shadow-lg overflow-x-hidden p-0 m-0 border-0">
         
         {/* Full-bleed Seamless Royal Hero */}
-        <HeroInvitation />
+        <HeroInvitation isRevealed={isEnvelopeOpen} />
 
         {/* Auspicious Muhurat & Save The Date (26 January 2027) */}
         <ScratchDate />
