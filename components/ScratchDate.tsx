@@ -13,7 +13,7 @@ export default function ScratchDate() {
     const gCalUrl = `https://calendar.google.com/calendar/render?action=TEMPLATE&text=${encodeURIComponent(
       `Wedding of ${couple.groom.firstName} & ${couple.bride.firstName}`
     )}&details=${encodeURIComponent(
-      `Wedding Procession (Jaan) & Hast Melap of ${couple.groom.firstName} & ${couple.bride.firstName}. Procession from Galodiya to Navi Metral. ${couple.hashtag}`
+      `Jaan departs from Galodiya to Navi Metral at 10:00 AM, followed by auspicious Hast Melap at 12:40 PM for ${couple.groom.firstName} & ${couple.bride.firstName}. ${couple.hashtag}`
     )}&location=${encodeURIComponent(
       "Navi Metral Primary School, SH9, Khedbrahma, GJ"
     )}&dates=20270126T100000/20270126T160000&ctz=Asia/Kolkata`;
@@ -68,15 +68,15 @@ export default function ScratchDate() {
         {/* Auspicious Time & Ceremony Badge - High Contrast, Solid, Crisp */}
         <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-white border-2 border-gold-400 text-stone-900 text-xs font-serif font-bold mb-3 shadow-sm">
           <Clock className="w-3.5 h-3.5 text-[#7A1424] shrink-0" />
-          <span className="text-[#7A1424] font-black">Wedding Procession &amp; Hast Melap</span>
+          <span className="text-[#7A1424] font-black">Hast Melap</span>
           <span className="text-gold-500 font-bold">•</span>
-          <span className="text-stone-900 font-black">10:00 AM</span>
+          <span className="text-stone-900 font-black">12:40 PM</span>
         </div>
 
         {/* Procession Route */}
         <p className="text-xs font-serif text-stone-700 font-medium flex items-center justify-center gap-1.5 mt-1 mb-5">
           <Navigation className="w-3.5 h-3.5 text-gold-700 shrink-0" />
-          <span>Procession: <strong className="text-stone-900 font-bold">Galodiya</strong> to <strong className="text-stone-900 font-bold">Navi Metral</strong></span>
+          <span>Jaan (10:00 AM): <strong className="text-stone-900 font-bold">Galodiya</strong> to <strong className="text-stone-900 font-bold">Navi Metral</strong></span>
         </p>
 
         {/* Add to Calendar Button */}

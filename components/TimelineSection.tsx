@@ -97,7 +97,7 @@ export default function TimelineSection() {
       <div className="space-y-4 max-w-md mx-auto">
         <AnimatePresence mode="popLayout">
           {filteredCeremonies.map((event, index) => {
-            const isWeddingProcession = event.id === "wedding-procession";
+            const isHighlighted = event.id === "wedding-procession" || event.id === "hast-melap";
             const originalIndex = ceremonies.findIndex((c) => c.id === event.id);
 
             return (
@@ -112,7 +112,7 @@ export default function TimelineSection() {
                 exit={{ opacity: 0, y: -12 }}
                 transition={{ duration: 0.3, delay: index * 0.04 }}
                 className={`relative w-full rounded-2xl p-4 sm:p-5 transition-all ${
-                  isWeddingProcession
+                  isHighlighted
                     ? "bg-white border-2 border-[#7A1424] shadow-md ring-2 ring-gold-400/40"
                     : "bg-white border-2 border-gold-300/80 shadow-sm hover:shadow-md"
                 }`}

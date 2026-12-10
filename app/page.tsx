@@ -62,7 +62,7 @@ export default function Home() {
         {/* Lineage & Family Blessings (Shri Mukeshbhai & Smt. Induben Rathod) */}
         <InvitationText />
 
-        {/* Official 5-Ceremony Timeline (Jan 24 & 26, 2027) */}
+        {/* Official 6-Ceremony Timeline (Jan 24 & 26, 2027) */}
         <TimelineSection />
 
         {/* Live Countdown Timer */}
