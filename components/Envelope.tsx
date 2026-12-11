@@ -54,10 +54,10 @@ export default function Envelope({ onOpen, onStartOpen, isOpen }: EnvelopeProps)
       });
     } catch {}
 
-    // Transition to the main page after the royal HN logo zoom
+    // Transition to the main page after the royal HN logo splash zoom
     openTimerRef.current = setTimeout(() => {
       onOpen();
-    }, 2400);
+    }, 2800);
   };
 
   return (
@@ -129,33 +129,50 @@ export default function Envelope({ onOpen, onStartOpen, isOpen }: EnvelopeProps)
               </motion.div>
             </motion.div>
 
-            {/* 2. Pure White Background Screen with Zooming HN Logo Only */}
+            {/* 2. Pure White Background Splash Screen with Zooming HN Logo */}
             <AnimatePresence>
               {opening && (
                 <motion.div
                   key="white-zoom-reveal"
                   initial={{ opacity: 0 }}
                   animate={{ opacity: 1 }}
-                  transition={{ duration: 0.45 }}
-                  className="absolute inset-0 z-20 bg-white flex flex-col items-center justify-center p-6 text-center select-none overflow-hidden"
+                  transition={{ duration: 0.4 }}
+                  className="absolute inset-0 z-20 bg-[#FFFDF9] flex flex-col items-center justify-center p-6 text-center select-none overflow-hidden"
                 >
                   {/* Subtle warm golden ambient glow */}
                   <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[520px] h-[520px] rounded-full bg-gold-100/60 blur-3xl pointer-events-none" />
 
-                  {/* Majestic HN Crest Logo Alone with Zoom Animation */}
+                  {/* Majestic HN Crest Logo with Zoom Animation */}
                   <motion.div
-                    initial={{ scale: 0.15, opacity: 0 }}
-                    animate={{ scale: [0.15, 1.12, 1], opacity: 1 }}
+                    initial={{ scale: 0.25, opacity: 0 }}
+                    animate={{ scale: [0.25, 1.08, 1], opacity: 1 }}
                     transition={{ duration: 0.9, ease: [0.16, 1, 0.3, 1] }}
                     className="w-64 h-64 sm:w-72 sm:h-72 relative flex items-center justify-center"
                   >
                     <img
                       src="/images/hn-royal-crest.png"
                       alt="Nikhil & Hinal Royal Crest"
+                      loading="eager"
+                      decoding="sync"
                       className="w-full h-full object-contain filter drop-shadow-2xl"
                     />
                     {/* Golden halo glow behind the crest */}
                     <div className="absolute inset-0 rounded-full bg-gold-300/35 blur-3xl -z-10" />
+                  </motion.div>
+
+                  {/* Crisp Couple Title under HN Crest for clear recognition */}
+                  <motion.div
+                    initial={{ opacity: 0, y: 10 }}
+                    animate={{ opacity: 1, y: 0 }}
+                    transition={{ delay: 0.45, duration: 0.6 }}
+                    className="mt-3 flex flex-col items-center"
+                  >
+                    <span className="font-cinzel text-xl sm:text-2xl font-black text-[#7A1424] tracking-wider">
+                      Nikhil &amp; Hinal
+                    </span>
+                    <span className="font-cinzel text-[11px] font-bold text-[#8B6514] tracking-[0.22em] uppercase mt-1">
+                      #JabNikhilMetHinal
+                    </span>
                   </motion.div>
                 </motion.div>
               )}

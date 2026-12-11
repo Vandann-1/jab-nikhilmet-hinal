@@ -8,7 +8,7 @@ export const viewport: Viewport = {
 };
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://jabnikhilmethinal.vercel.app"),
+  metadataBase: new URL("https://jab-nikhilmet-hinal.vercel.app"),
   title: `${weddingData.couple.groom.firstName} & ${weddingData.couple.bride.firstName} - Royal Wedding Invitation`,
   description: `We cordially invite you to celebrate the wedding ceremony of ${weddingData.couple.groom.fullName} & ${weddingData.couple.bride.fullName} on ${weddingData.theDate.formattedDisplayDate}. ${weddingData.couple.hashtag}`,
   icons: {
@@ -22,7 +22,7 @@ export const metadata: Metadata = {
   openGraph: {
     type: "website",
     locale: "en_US",
-    url: "https://jabnikhilmethinal.vercel.app",
+    url: "https://jab-nikhilmet-hinal.vercel.app",
     siteName: "Nikhil & Hinal Wedding",
     title: `${weddingData.couple.groom.firstName} & ${weddingData.couple.bride.firstName} • Royal Wedding Invitation`,
     description: `Save the date for the wedding celebrations on ${weddingData.theDate.formattedDisplayDate}. ${weddingData.couple.hashtag}`,
@@ -68,9 +68,13 @@ export default function RootLayout({
           href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700;800;900&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&family=Montserrat:wght@300;400;500;600;700&family=Great+Vibes&display=swap"
           rel="stylesheet"
         />
+        {/* Preload HN Royal Crest & Envelope so splash screen shows instantly */}
+        <link rel="preload" as="image" href="/images/hn-royal-crest.png" />
+        <link rel="preload" as="image" href="/images/royal-envelope.png" />
+
         {/* Direct meta tags for WhatsApp & iMessage preview cards */}
-        <meta property="og:image" content="https://jabnikhilmethinal.vercel.app/images/og-share-preview.jpg" />
-        <meta property="og:image:secure_url" content="https://jabnikhilmethinal.vercel.app/images/og-share-preview.jpg" />
+        <meta property="og:image" content="https://jab-nikhilmet-hinal.vercel.app/images/og-share-preview.jpg" />
+        <meta property="og:image:secure_url" content="https://jab-nikhilmet-hinal.vercel.app/images/og-share-preview.jpg" />
         <meta property="og:image:type" content="image/jpeg" />
         <meta property="og:image:width" content="1200" />
         <meta property="og:image:height" content="630" />
